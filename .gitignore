@@ -1,0 +1,27 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+
+# Tooling
+.claude/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+
+# Generated data & logs
+data/index/
+*.faiss
+server.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
